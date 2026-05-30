@@ -1,0 +1,9 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# PyInstaller build cache
+build/
+
+# Runtime export files
+ip_report_*.csv
